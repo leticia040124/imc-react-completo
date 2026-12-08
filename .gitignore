@@ -1,0 +1,13 @@
+node_modules/
+dist/
+!.env.example
+.vercel/
+.DS_Store
+
+playwright-report/
+test-results/
+coverage/
+
+.env
+.env.*
+!.env.example
